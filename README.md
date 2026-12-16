@@ -1,7 +1,7 @@
 <h1 align="center">Jenkins CI/CD on AWS for Shopwise</h1>
 
 <p align="center">
-  <img src="docs/evidence/aws-main-logo-2025-orange-arrow-icon-1.png" alt="AWS" width="180">
+  <img src="docs/evidence/aws-main-logo-2025-orange-arrow-icon-1.png" alt="AWS" width="120">
   <br><br>
   <a href="https://aws.amazon.com/"><img src="https://img.shields.io/badge/AWS-us--east--1-232F3E?logo=amazonwebservices&logoColor=white" alt="AWS" height="32"></a>
   <a href="https://www.terraform.io/"><img src="https://img.shields.io/badge/Terraform-1.x-7B42BC?logo=terraform&logoColor=white" alt="Terraform" height="32"></a>
