@@ -2,6 +2,13 @@
 
 <p align="center">
   <img src="docs/evidence/aws-main-logo-2025-orange-arrow-icon-1.png" alt="AWS" width="180">
+  <br><br>
+  <a href="https://aws.amazon.com/"><img src="https://img.shields.io/badge/AWS-us--east--1-232F3E?logo=amazonwebservices&logoColor=white" alt="AWS"></a>
+  <a href="https://www.terraform.io/"><img src="https://img.shields.io/badge/Terraform-1.x-7B42BC?logo=terraform&logoColor=white" alt="Terraform"></a>
+  <a href="https://www.jenkins.io/"><img src="https://img.shields.io/badge/Jenkins-Pipeline-D24939?logo=jenkins&logoColor=white" alt="Jenkins"></a>
+  <a href="https://aws.amazon.com/ecr/"><img src="https://img.shields.io/badge/Docker-ECR-2496ED?logo=docker&logoColor=white" alt="Docker"></a>
+  <a href="https://www.packer.io/"><img src="https://img.shields.io/badge/Packer-AMI-02A8EF?logo=packer&logoColor=white" alt="Packer"></a>
+  <a href="https://www.ansible.com/"><img src="https://img.shields.io/badge/Ansible-AMI%20provision-EE0000?logo=ansible&logoColor=white" alt="Ansible"></a>
 </p>
 
 Private Jenkins on AWS builds and promotes a Shopwise Docker image. HTTPS terminates on an Application Load Balancer. A private Auto Scaling Group runs the app against RDS MySQL. The database and the app hosts have no public path to the internet.
@@ -9,13 +16,6 @@ Private Jenkins on AWS builds and promotes a Shopwise Docker image. HTTPS termin
 AWS compute was destroyed after the working run so idle NAT, EC2, and RDS cost does not keep accruing. Hostnames below do not resolve today. Proof is the architecture diagrams and screenshots in this README.
 
 > This repository presents the project. The source code is private and available on request.
-
-[![AWS](https://img.shields.io/badge/AWS-us--east--1-232F3E?logo=amazonwebservices&logoColor=white)](https://aws.amazon.com/)
-[![Terraform](https://img.shields.io/badge/Terraform-1.x-7B42BC?logo=terraform&logoColor=white)](https://www.terraform.io/)
-[![Jenkins](https://img.shields.io/badge/Jenkins-Pipeline-D24939?logo=jenkins&logoColor=white)](https://www.jenkins.io/)
-[![Docker](https://img.shields.io/badge/Docker-ECR-2496ED?logo=docker&logoColor=white)](https://aws.amazon.com/ecr/)
-[![Packer](https://img.shields.io/badge/Packer-AMI-02A8EF?logo=packer&logoColor=white)](https://www.packer.io/)
-[![Ansible](https://img.shields.io/badge/Ansible-AMI%20provision-EE0000?logo=ansible&logoColor=white)](https://www.ansible.com/)
 
 | | |
 | --- | --- |
